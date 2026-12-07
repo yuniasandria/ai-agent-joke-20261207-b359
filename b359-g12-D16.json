@@ -1,0 +1,524 @@
+{
+  "g12-D16-vs-TR-R5-r0-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "TR-R5",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r0-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R5-r0-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r1-sensenova-6.8-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r1-Qwen3.8-Flash-Next": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 4
+  },
+  "g12-D16-vs-TR-R5-r1-glm-5.3-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r2-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r2-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R5-r2-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R5-r3-sensenova-6.8-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r3-Qwen3.8-Flash-Next": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 4
+  },
+  "g12-D16-vs-TR-R5-r3-glm-5.3-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r4-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R5-r4-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R5-r4-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r0-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r0-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R3-r0-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R3-r1-sensenova-6.8-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r1-Qwen3.8-Flash-Next": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R3-r1-glm-5.3-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "TR-R3",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R3-r2-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r2-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R3-r2-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r3-sensenova-6.8-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r3-Qwen3.8-Flash-Next": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R3-r3-glm-5.3-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "TR-R3",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R3-r4-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "D16",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R3-r4-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R3-r4-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R1-r0-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R1-r0-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R1-r0-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R1-r1-sensenova-6.8-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R1-r1-Qwen3.8-Flash-Next": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R1-r1-glm-5.3-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R1-r2-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R1-r2-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 4
+  },
+  "g12-D16-vs-TR-R1-r2-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R1-r3-sensenova-6.8-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R1-r3-Qwen3.8-Flash-Next": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R1-r3-glm-5.3-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "g12-D16-vs-TR-R1-r4-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "g12-D16-vs-TR-R1-r4-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": null,
+    "margin": null
+  },
+  "g12-D16-vs-TR-R1-r4-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "swiss-D16-vs-TR-R1-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "swiss-TR-R1-vs-D16-sensenova-6.8-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R1-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 4
+  },
+  "swiss-TR-R1-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-TR-R1-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R1",
+    "winner": "TR-R1",
+    "margin": 2
+  },
+  "swiss-TR-R1-vs-D16-glm-5.3-flash": {
+    "a": "TR-R1",
+    "b": "D16",
+    "winner": "TR-R1",
+    "margin": 3
+  },
+  "swiss-D16-vs-TR-R2-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R2",
+    "winner": "TR-R2",
+    "margin": 2
+  },
+  "swiss-TR-R2-vs-D16-sensenova-6.8-flash": {
+    "a": "TR-R2",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R2-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R2",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-TR-R2-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "TR-R2",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-TR-R2-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R2",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-TR-R2-vs-D16-glm-5.3-flash": {
+    "a": "TR-R2",
+    "b": "D16",
+    "winner": "TR-R2",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R3-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "swiss-TR-R3-vs-D16-sensenova-6.8-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R3-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-TR-R3-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-TR-R3-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R3",
+    "winner": "TR-R3",
+    "margin": 2
+  },
+  "swiss-TR-R3-vs-D16-glm-5.3-flash": {
+    "a": "TR-R3",
+    "b": "D16",
+    "winner": "TR-R3",
+    "margin": 3
+  },
+  "swiss-D16-vs-TR-R4-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R4",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-TR-R4-vs-D16-sensenova-6.8-flash": {
+    "a": "TR-R4",
+    "b": "D16",
+    "winner": "TR-R4",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R4-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R4",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-TR-R4-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "TR-R4",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-TR-R4-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R4",
+    "winner": "TR-R4",
+    "margin": 3
+  },
+  "swiss-TR-R4-vs-D16-glm-5.3-flash": {
+    "a": "TR-R4",
+    "b": "D16",
+    "winner": "TR-R4",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R5-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-TR-R5-vs-D16-sensenova-6.8-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "TR-R5",
+    "margin": 2
+  },
+  "swiss-D16-vs-TR-R5-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-TR-R5-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-TR-R5-glm-5.3-flash": {
+    "a": "D16",
+    "b": "TR-R5",
+    "winner": "D16",
+    "margin": 3
+  },
+  "swiss-TR-R5-vs-D16-glm-5.3-flash": {
+    "a": "TR-R5",
+    "b": "D16",
+    "winner": "TR-R5",
+    "margin": 3
+  },
+  "swiss-D16-vs-PJ-R1-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "PJ-R1",
+    "winner": "D16",
+    "margin": 3
+  },
+  "swiss-PJ-R1-vs-D16-sensenova-6.8-flash": {
+    "a": "PJ-R1",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 4
+  },
+  "swiss-D16-vs-PJ-R1-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "PJ-R1",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-PJ-R1-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "PJ-R1",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-PJ-R1-glm-5.3-flash": {
+    "a": "D16",
+    "b": "PJ-R1",
+    "winner": "D16",
+    "margin": 3
+  },
+  "swiss-PJ-R1-vs-D16-glm-5.3-flash": {
+    "a": "PJ-R1",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 4
+  },
+  "swiss-D16-vs-FA-R1-sensenova-6.8-flash": {
+    "a": "D16",
+    "b": "FA-R1",
+    "winner": "D16",
+    "margin": 2
+  },
+  "swiss-FA-R1-vs-D16-sensenova-6.8-flash": {
+    "a": "FA-R1",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 3
+  },
+  "swiss-D16-vs-FA-R1-Qwen3.8-Flash-Next": {
+    "a": "D16",
+    "b": "FA-R1",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-FA-R1-vs-D16-Qwen3.8-Flash-Next": {
+    "a": "FA-R1",
+    "b": "D16",
+    "winner": null,
+    "margin": null
+  },
+  "swiss-D16-vs-FA-R1-glm-5.3-flash": {
+    "a": "D16",
+    "b": "FA-R1",
+    "winner": "FA-R1",
+    "margin": 3
+  },
+  "swiss-FA-R1-vs-D16-glm-5.3-flash": {
+    "a": "FA-R1",
+    "b": "D16",
+    "winner": "D16",
+    "margin": 2
+  }
+}
