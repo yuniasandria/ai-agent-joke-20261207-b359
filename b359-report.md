@@ -46,6 +46,11 @@ program/v1, Force_Last, gate 1–280 chars, judge glm-5.3-flash (exact brief).
   di semua kaki. Gap ke R1/R3 bukan panjang — R1/R3 memang line luar biasa
   kuat (reversal sempurna 68 chars).
 
+## Head-to-head D3 vs v1 (best-of-5 x 3 model)
+- D3 vs v1: 8-2 MENANG DECISIVE (sensenova 4-1, glm 4-1, Qwen 5 err).
+- D3 jelas lebih kuat dari v1 — tapi itu syarat perlu, bukan cukup.
+  G12 vs R3/R1 tetap gagal, maka rekomendasi tetap NO-SUBMIT / HOLD.
+
 ## Rekomendasi: NO-SUBMIT / HOLD
 Tidak ada kandidat yang lolos G12 penuh. D3 paling dekat (menang R5 14-0,
 swiss 0.811) tapi kalah R3 + R1 dan judge_low 0.371 < 0.42. Submit akan

@@ -1,0 +1,92 @@
+{
+  "h2h-D3-vs-V1-r0-sensenova-6.8-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "V1",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r0-Qwen3.8-Flash-Next": {
+    "a": "D3",
+    "b": "V1",
+    "winner": null,
+    "margin": null
+  },
+  "h2h-D3-vs-V1-r0-glm-5.3-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r1-sensenova-6.8-flash": {
+    "a": "V1",
+    "b": "D3",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r1-Qwen3.8-Flash-Next": {
+    "a": "V1",
+    "b": "D3",
+    "winner": null,
+    "margin": null
+  },
+  "h2h-D3-vs-V1-r1-glm-5.3-flash": {
+    "a": "V1",
+    "b": "D3",
+    "winner": "V1",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r2-sensenova-6.8-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r2-Qwen3.8-Flash-Next": {
+    "a": "D3",
+    "b": "V1",
+    "winner": null,
+    "margin": null
+  },
+  "h2h-D3-vs-V1-r2-glm-5.3-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r3-sensenova-6.8-flash": {
+    "a": "V1",
+    "b": "D3",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r3-Qwen3.8-Flash-Next": {
+    "a": "V1",
+    "b": "D3",
+    "winner": null,
+    "margin": null
+  },
+  "h2h-D3-vs-V1-r3-glm-5.3-flash": {
+    "a": "V1",
+    "b": "D3",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r4-sensenova-6.8-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "D3",
+    "margin": 2
+  },
+  "h2h-D3-vs-V1-r4-Qwen3.8-Flash-Next": {
+    "a": "D3",
+    "b": "V1",
+    "winner": null,
+    "margin": null
+  },
+  "h2h-D3-vs-V1-r4-glm-5.3-flash": {
+    "a": "D3",
+    "b": "V1",
+    "winner": "D3",
+    "margin": 2
+  }
+}
